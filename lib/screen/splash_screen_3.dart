@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'splash_screen_1.dart';
+import 'package:flutter_application_1/screen/login/login.dart';
 
 class SplashScreen3 extends StatelessWidget {
   const SplashScreen3({super.key});
@@ -106,7 +106,7 @@ class SplashScreen3 extends StatelessWidget {
                     // TODO: nanti diarahkan ke halaman berikutnya
                     Navigator.push(
                       context,
-                      MaterialPageRoute(builder: (context) => SplashScreen1()),
+                      MaterialPageRoute(builder: (context) => Login()),
                     );
                   },
                   style: ElevatedButton.styleFrom(

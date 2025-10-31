@@ -8,7 +8,7 @@ class SplashScreen1 extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.white,
-
+      
       // 🔹 Semua isi di tengah
       body: Center(
         child: Column(
