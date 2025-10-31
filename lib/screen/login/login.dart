@@ -111,6 +111,18 @@ class Login extends StatelessWidget {
                     ),
                   ),
                 ),
+                const SizedBox(height: 10),
+                // 🔹 Teks "Lupa Password?" di sebelah kanan
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: TextButton(
+                    onPressed: () {},
+                    child: Text(
+                      'Lupa Password?',
+                      style: TextStyle(color: Colors.blue[700], fontSize: 14),
+                    ),
+                  ),
+                ),
               ],
             ),
           ),
