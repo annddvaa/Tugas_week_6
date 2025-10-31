@@ -8,7 +8,7 @@ class SplashScreen1 extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
 
-      // 🔹 Bungkus body dengan Center supaya semua isi ada di tengah layar
+      // 🔹 Semua isi di tengah
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center, // posisi tengah vertikal
@@ -27,8 +27,9 @@ class SplashScreen1 extends StatelessWidget {
               ),
             ),
 
-            const SizedBox(height: 30), // jarak bawah
-            // 🔸 Teks contoh di bawah gambar
+            const SizedBox(height: 30),
+
+            // 🔸 Title
             const Text(
               'Welcome',
               style: TextStyle(
@@ -37,53 +38,77 @@ class SplashScreen1 extends StatelessWidget {
                 color: Colors.black,
               ),
             ),
-            // 🔹 Tambahkan jarak antara title dan subtitle
+
             const SizedBox(height: 10),
-            // 🔹 Subtitle
+
+            // 🔸 Subtitle
             const Text(
               'Forgot to bring your wallet when you are shopping?',
+              textAlign: TextAlign.center,
               style: TextStyle(
                 fontSize: 16,
                 color: Colors.grey,
                 fontWeight: FontWeight.bold,
               ),
             ),
-            Row(
-              mainAxisAlignment:
-                  MainAxisAlignment.center, // posisi tengah vertikal
 
+            const SizedBox(height: 30),
+
+            // 🔸 Bullet indikator
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                //bulet 1
+                // Bullet 1 (aktif)
                 Container(
                   width: 10,
                   height: 10,
                   decoration: const BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color(0xFF84a98c), // warna terang
+                    color: Color(0xFF84A98C), // warna terang
                   ),
                 ),
                 const SizedBox(width: 10),
-                //bulet 2
+
+                // Bullet 2
                 Container(
                   width: 10,
                   height: 10,
                   decoration: const BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color(0xFFedede9), // warna terang
+                    color: Color(0xFFedede9), // warna redup
                   ),
                 ),
                 const SizedBox(width: 10),
-                //bulet 3
+
+                // Bullet 3
                 Container(
                   width: 10,
                   height: 10,
                   decoration: const BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color(0xFFedede9), // warna terang
+                    color: Color(0xFFedede9), // warna redup
                   ),
                 ),
-                const SizedBox(width: 10),
               ],
+            ),
+
+            const SizedBox(height: 40),
+
+            // 🔹 Tombol Continue (dibawah Row)
+            Container(
+              child: ElevatedButton(
+                onPressed: () {
+                  // TODO: nanti diarahkan ke halaman berikutnya
+                  // contoh: Navigator.push(context, MaterialPageRoute(builder: (context) => SplashScreen2()));
+                },
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Color(0xFF84A98C),
+                ),
+                child: Text(
+                  "Continue",
+                  style: TextStyle(fontSize: 18, color: Colors.white),
+                ),
+              ),
             ),
           ],
         ),
