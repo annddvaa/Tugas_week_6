@@ -75,6 +75,42 @@ class Login extends StatelessWidget {
                     ),
                   ),
                 ),
+                SizedBox(height: 20),
+
+                // 🔹 Input Password
+                TextField(
+                  obscureText: true, // 🟢 Menyembunyikan teks
+                  decoration: InputDecoration(
+                    labelText: 'Password',
+                    hintText: 'Masukkan password anda',
+                    prefixIcon: Icon(Icons.lock_outline),
+                    suffixIcon: Icon(
+                      Icons.visibility_off,
+                    ), // ikon mata di kanan
+                    // 🔹 Border default
+                    border: OutlineInputBorder(
+                      borderRadius: const BorderRadius.all(Radius.circular(12)),
+                    ),
+
+                    // 🟢 Border saat state NORMAL (belum diklik)
+                    enabledBorder: OutlineInputBorder(
+                      borderRadius: BorderRadius.all(Radius.circular(12)),
+                      borderSide: BorderSide(
+                        color: Colors.grey[300]!, // warna abu untuk normal
+                        width: 1.2,
+                      ),
+                    ),
+
+                    // 🔵 Border saat state FOCUS (sudah diklik)
+                    focusedBorder: OutlineInputBorder(
+                      borderRadius: BorderRadius.all(Radius.circular(12)),
+                      borderSide: BorderSide(
+                        color: Colors.blue[700]!, // warna hijau saat fokus
+                        width: 1.8,
+                      ),
+                    ),
+                  ),
+                ),
               ],
             ),
           ),
