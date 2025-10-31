@@ -39,7 +39,6 @@ class SplashScreen1 extends StatelessWidget {
             ),
             // 🔹 Tambahkan jarak antara title dan subtitle
             const SizedBox(height: 10),
-
             // 🔹 Subtitle
             const Text(
               'Forgot to bring your wallet when you are shopping?',
@@ -48,6 +47,43 @@ class SplashScreen1 extends StatelessWidget {
                 color: Colors.grey,
                 fontWeight: FontWeight.bold,
               ),
+            ),
+            Row(
+              mainAxisAlignment:
+                  MainAxisAlignment.center, // posisi tengah vertikal
+
+              children: [
+                //bulet 1
+                Container(
+                  width: 10,
+                  height: 10,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color(0xFF84a98c), // warna terang
+                  ),
+                ),
+                const SizedBox(width: 10),
+                //bulet 2
+                Container(
+                  width: 10,
+                  height: 10,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color(0xFFedede9), // warna terang
+                  ),
+                ),
+                const SizedBox(width: 10),
+                //bulet 3
+                Container(
+                  width: 10,
+                  height: 10,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color(0xFFedede9), // warna terang
+                  ),
+                ),
+                const SizedBox(width: 10),
+              ],
             ),
           ],
         ),
