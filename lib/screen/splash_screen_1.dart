@@ -31,9 +31,9 @@ class SplashScreen1 extends StatelessWidget {
 
             // 🔸 Teks contoh di bawah gambar
             const Text(
-              'Selamat Datang!',
+              'Welcome',
               style: TextStyle(
-                fontSize: 24,
+                fontSize: 10.0,
                 fontWeight: FontWeight.bold,
                 color: Colors.black,
               ),
