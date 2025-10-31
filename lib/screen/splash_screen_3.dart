@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
+import 'splash_screen_1.dart';
 
-class SplashScreen1 extends StatelessWidget {
-  const SplashScreen1({super.key});
+class SplashScreen3 extends StatelessWidget {
+  const SplashScreen3({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -21,7 +22,7 @@ class SplashScreen1 extends StatelessWidget {
                 shape: BoxShape.circle,
                 color: Colors.amber, // warna latar belakang bulat
                 image: DecorationImage(
-                  image: AssetImage('assets/images/foto1.png'),
+                  image: AssetImage('assets/images/foto3.png'),
                   fit: BoxFit.cover,
                 ),
               ),
@@ -64,7 +65,7 @@ class SplashScreen1 extends StatelessWidget {
                   height: 10,
                   decoration: const BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color(0xFF84A98C), // warna terang
+                    color: Color(0xFFedede9), // warna terang
                   ),
                 ),
                 const SizedBox(width: 10),
@@ -86,7 +87,7 @@ class SplashScreen1 extends StatelessWidget {
                   height: 10,
                   decoration: const BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color(0xFFedede9), // warna redup
+                    color: Color(0xFF84A98C), // warna redup
                   ),
                 ),
               ],
@@ -103,7 +104,10 @@ class SplashScreen1 extends StatelessWidget {
                 child: ElevatedButton(
                   onPressed: () {
                     // TODO: nanti diarahkan ke halaman berikutnya
-                    // contoh: Navigator.push(context, MaterialPageRoute(builder: (context) => SplashScreen2()));
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => SplashScreen1()),
+                    );
                   },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Color(0xFF84A98C),
