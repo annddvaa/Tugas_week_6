@@ -28,14 +28,25 @@ class SplashScreen1 extends StatelessWidget {
             ),
 
             const SizedBox(height: 30), // jarak bawah
-
             // 🔸 Teks contoh di bawah gambar
             const Text(
               'Welcome',
               style: TextStyle(
-                fontSize: 10.0,
+                fontSize: 25,
                 fontWeight: FontWeight.bold,
                 color: Colors.black,
+              ),
+            ),
+            // 🔹 Tambahkan jarak antara title dan subtitle
+            const SizedBox(height: 10),
+
+            // 🔹 Subtitle
+            const Text(
+              'Forgot to bring your wallet when you are shopping?',
+              style: TextStyle(
+                fontSize: 16,
+                color: Colors.grey,
+                fontWeight: FontWeight.bold,
               ),
             ),
           ],
