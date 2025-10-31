@@ -96,17 +96,21 @@ class SplashScreen1 extends StatelessWidget {
 
             // 🔹 Tombol Continue (dibawah Row)
             Container(
-              child: ElevatedButton(
-                onPressed: () {
-                  // TODO: nanti diarahkan ke halaman berikutnya
-                  // contoh: Navigator.push(context, MaterialPageRoute(builder: (context) => SplashScreen2()));
-                },
-                style: ElevatedButton.styleFrom(
-                  backgroundColor: Color(0xFF84A98C),
-                ),
-                child: Text(
-                  "Continue",
-                  style: TextStyle(fontSize: 18, color: Colors.white),
+              child: SizedBox(
+                height: 40,
+                width: double.infinity,
+                child: ElevatedButton(
+                  onPressed: () {
+                    // TODO: nanti diarahkan ke halaman berikutnya
+                    // contoh: Navigator.push(context, MaterialPageRoute(builder: (context) => SplashScreen2()));
+                  },
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Color(0xFF84A98C),
+                  ),
+                  child: Text(
+                    "Continue",
+                    style: TextStyle(fontSize: 18, color: Colors.white),
+                  ),
                 ),
               ),
             ),
