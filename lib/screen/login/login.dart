@@ -11,18 +11,18 @@ class Login extends StatelessWidget {
           // 🔹 Membungkus seluruh isi agar berada di tengah layar
           child: Container(
             padding: const EdgeInsets.all(20.0),
-            child: const Column(
+            child: Column(
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
-                SizedBox(height: 80),
+                const SizedBox(height: 80),
 
                 // 🔸 Icon di tengah
-                Icon(Icons.lock_outline, size: 80, color: Colors.green),
+                const Icon(Icons.lock_outline, size: 80, color: Colors.green),
 
-                SizedBox(height: 20),
+                const SizedBox(height: 20),
 
                 // 🔸 Text Title
-                Text(
+                const Text(
                   'Welcome',
                   style: TextStyle(
                     fontSize: 28,
@@ -31,13 +31,49 @@ class Login extends StatelessWidget {
                   ),
                 ),
 
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
 
                 // 🔸 Subtitle
-                Text(
+                const Text(
                   'Silakan login untuk melanjutkan',
                   textAlign: TextAlign.center,
                   style: TextStyle(fontSize: 16, color: Colors.green),
+                ),
+
+                const SizedBox(height: 30),
+
+                // 🔹 TextField Input Email
+                TextField(
+                  keyboardType:
+                      TextInputType.emailAddress, // keyboard khusus email
+                  decoration: InputDecoration(
+                    labelText: 'Email',
+                    hintText: 'Masukkan email anda',
+                    prefixIcon: const Icon(Icons.email_outlined),
+
+                    // 🔹 Border default
+                    border: OutlineInputBorder(
+                      borderRadius: const BorderRadius.all(Radius.circular(12)),
+                    ),
+
+                    // 🟢 Border saat state NORMAL (belum diklik)
+                    enabledBorder: OutlineInputBorder(
+                      borderRadius: BorderRadius.all(Radius.circular(12)),
+                      borderSide: BorderSide(
+                        color: Colors.grey[300]!, // warna abu untuk normal
+                        width: 1.2,
+                      ),
+                    ),
+
+                    // 🔵 Border saat state FOCUS (sudah diklik)
+                    focusedBorder: OutlineInputBorder(
+                      borderRadius: BorderRadius.all(Radius.circular(12)),
+                      borderSide: BorderSide(
+                        color: Colors.blue[700]!, // warna hijau saat fokus
+                        width: 1.8,
+                      ),
+                    ),
+                  ),
                 ),
               ],
             ),
