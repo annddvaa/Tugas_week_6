@@ -10,6 +10,7 @@ void main() {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
       ),
       home: SplashScreen1(), // panggil class SplashScreen1 dari file lain
+      debugShowCheckedModeBanner: false,
     ),
   );
 }
