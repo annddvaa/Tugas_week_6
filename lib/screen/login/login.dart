@@ -7,36 +7,40 @@ class Login extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: SingleChildScrollView(
-        child: Container(
-          padding: const EdgeInsets.all(20.0),
-          child: const Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              SizedBox(height: 80),
+        child: Center(
+          // 🔹 Membungkus seluruh isi agar berada di tengah layar
+          child: Container(
+            padding: const EdgeInsets.all(20.0),
+            child: const Column(
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                SizedBox(height: 80),
 
-              // 🔹 Icon kunci di tengah
-              Icon(Icons.lock_outline, size: 80, color: Colors.green),
+                // 🔸 Icon di tengah
+                Icon(Icons.lock_outline, size: 80, color: Colors.green),
 
-              SizedBox(height: 20),
+                SizedBox(height: 20),
 
-              // 🔹 Teks “Welcome”
-              Text(
-                'Welcome',
-                style: TextStyle(
-                  fontSize: 28,
-                  fontWeight: FontWeight.bold,
-                  color: Colors.black,
+                // 🔸 Text Title
+                Text(
+                  'Welcome',
+                  style: TextStyle(
+                    fontSize: 28,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.black,
+                  ),
                 ),
-              ),
 
-              SizedBox(height: 10),
+                SizedBox(height: 10),
 
-              // 🔹 Teks “Silakan login untuk melanjutkan”
-              Text(
-                'Silakan login untuk melanjutkan',
-                style: TextStyle(fontSize: 16, color: Colors.grey),
-              ),
-            ],
+                // 🔸 Subtitle
+                Text(
+                  'Silakan login untuk melanjutkan',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: 16, color: Colors.green),
+                ),
+              ],
+            ),
           ),
         ),
       ),
