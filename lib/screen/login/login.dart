@@ -124,6 +124,7 @@ class Login extends StatelessWidget {
                     ),
                   ),
                 ),
+                const SizedBox(height: 10),
                 Container(
                   margin: EdgeInsets.only(left: 5, right: 5),
                   child: SizedBox(
@@ -144,10 +145,10 @@ class Login extends StatelessWidget {
                   ),
                 ),
 
-                const SizedBox(height: 30),
+                const SizedBox(height: 10),
                 // 🔹 Garis “atau”
                 Row(
-                  children: const [
+                  children: [
                     Expanded(
                       child: Divider(
                         color: Colors.grey[300],
@@ -164,6 +165,32 @@ class Login extends StatelessWidget {
                       ),
                     ),
                   ],
+                ),
+                const SizedBox(height: 10),
+
+                // 🔹 Tombol Login Google (pakai Icon bawaan)
+                SizedBox(
+                  width: double.infinity, // 👉 Biar lebarnya penuh
+                  height: 40, // opsional, biar konsisten tinggi
+                  child: OutlinedButton.icon(
+                    onPressed: () {},
+                    icon: Icon(
+                      Icons.g_mobiledata,
+                      color: Colors.grey,
+                      size: 30,
+                    ),
+                    label: Text(
+                      'Login dengan Google',
+                      style: TextStyle(color: Colors.grey, fontSize: 18),
+                    ),
+                    style: OutlinedButton.styleFrom(
+                      padding: const EdgeInsets.symmetric(vertical: 12),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      side: const BorderSide(color: Colors.grey),
+                    ),
+                  ),
                 ),
               ],
             ),
