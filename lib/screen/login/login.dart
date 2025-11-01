@@ -124,21 +124,46 @@ class Login extends StatelessWidget {
                     ),
                   ),
                 ),
-                ElevatedButton(
-                  onPressed: () {},
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.blue[700],
-                    foregroundColor: Colors.white,
-                    padding: const EdgeInsets.symmetric(vertical: 16),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(12),
+                Container(
+                  margin: EdgeInsets.only(left: 5, right: 5),
+                  child: SizedBox(
+                    height: 40,
+                    width: double.infinity,
+                    child: ElevatedButton(
+                      onPressed: () {
+                        // TODO: nanti diarahkan ke halaman berikutnya
+                      },
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: Color(0xFF84A98C),
+                      ),
+                      child: Text(
+                        "Login",
+                        style: TextStyle(fontSize: 18, color: Colors.white),
+                      ),
                     ),
-                    elevation: 2,
                   ),
-                  child: const Text(
-                    'Login',
-                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
-                  ),
+                ),
+
+                const SizedBox(height: 30),
+                // 🔹 Garis “atau”
+                Row(
+                  children: const [
+                    Expanded(
+                      child: Divider(
+                        color: Colors.grey[300],
+                        thickness: 1,
+                        endIndent: 10,
+                      ),
+                    ),
+                    Text("atau", style: TextStyle(color: Colors.grey[600])),
+                    Expanded(
+                      child: Divider(
+                        color: Colors.grey[300],
+                        thickness: 1,
+                        indent: 10,
+                      ),
+                    ),
+                  ],
                 ),
               ],
             ),
